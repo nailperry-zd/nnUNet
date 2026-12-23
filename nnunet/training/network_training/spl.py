@@ -4,7 +4,7 @@ import torch.nn as nn
 import torch.nn.functional as F
 from nnunet.training.loss_functions.focal_loss import FocalLossNonBatch
 from nnunet.training.network_training.nnUNetTrainerV2 import nnUNetTrainerV2
-from nnunet.training.network_training import nnUNetTrainerV2_zonal
+from nnunet.training.network_training.nnUNetTrainerV2_zonal import nnUNetTrainerV2_zonal
 
 softmax_helper = lambda x: F.softmax(x, 1)
 
